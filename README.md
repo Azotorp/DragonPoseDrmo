@@ -17,3 +17,7 @@ The gyro reports how the phone is tilted, not where your face is, so the page as
 - `src/build.py`: run `python3 src/build.py` after editing to regenerate `index.html`
 
 Uses [Three.js](https://threejs.org) r160 (MIT).
+
+## Live demo
+
+https://azotorp.github.io/DragonPoseDrmo/
