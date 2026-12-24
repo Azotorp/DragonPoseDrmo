@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dragon Pose · Above the clouds</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#95c5ee;color:#102949;font:500 15px/1.5 system-ui;overflow:hidden}
+canvas{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);touch-action:none}
+aside{position:fixed;inset:auto env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:flex;justify-content:center;align-items:center;gap:8px;padding:12px;pointer-events:none}
+button,output{font:inherit;border:1px solid #ffffffaa;color:inherit;background:#f5fbffdf;border-radius:24px;padding:9px 17px;box-shadow:0 4px 22px #21487718}
+button{cursor:pointer;pointer-events:auto}
+output:empty{display:none}
+</style>
+<canvas tabindex="0" aria-label="Emerald and purple dragons in flight. Drag vertically or use up and down arrows to steer."></canvas>
+<aside><output role="status">Preparing the sky…</output><button hidden>Enable tilt</button></aside>
+<script type="module" src="./src/flight.mjs"></script>
+</html>
